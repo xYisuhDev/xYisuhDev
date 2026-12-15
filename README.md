@@ -6,7 +6,6 @@
 
 Me interesa construir sistemas fiables, automatizar despliegues y entender cómo funciona la infraestructura por dentro.
 
-<!-- Sustituye TU-LINKEDIN y TU-EMAIL -->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jes%C3%BAs-palma-gonz%C3%A1lez-299447285/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jesuspg7@proton.me)
 ![Profile views](https://komarev.com/ghpvc/?username=xYisuhDev&style=for-the-badge&color=blue)
@@ -24,8 +23,6 @@ Me interesa construir sistemas fiables, automatizar despliegues y entender cómo
 - 📫 Contacto: por LinkedIn o email (arriba)
 
 ## 🛠️ Stack y herramientas
-
-> Deja solo lo que realmente uses o estés aprendiendo.
 
 **Lenguajes**
 
